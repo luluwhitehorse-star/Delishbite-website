@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DelishBite Restaurant Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: "Poppins", sans-serif;
+            background-color: #fff8f2;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+        header {
+            background-color: #c0392b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        h1, h2 {
+            font-family: "Georgia", serif;
+        }
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: #fdf4ee;
+            border-radius: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        th, td {
+            border: 1px solid #dcdcdc;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: #f39c12;
+            color: white;
+        }
+        form {
+            background-color: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #2c3e50;
+            color: #fff;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>DelishBite Restaurant</h1>
+        <p><em>Welcome to our digital menu! Enjoy the best dishes in town.</em></p>
+    </header>
+
+    <section>
+        <h2>About Us</h2>
+        <p style="color:#8e44ad; font-weight:bold;">
+            DelishBite is your <strong>home of flavor</strong> — serving freshly cooked meals with love.<br>
+            Visit our <a href="https://www.delishbite.com" title="Visit our official website">official website</a> for more info.
+        </p>
+    </section>
+
+    <section>
+        <h2>Our Signature Dish</h2>
+        <a href="https://www.delishbite.com/menu" title="See full menu">
+            <img src="signature-dish.jpg" alt="Plate of our signature grilled chicken" width="300" 
+                 style="border-radius:10px; border:3px solid #e67e22;">
+        </a>
+    </section>
+
+    <section>
+        <h2>Menu Categories</h2>
+        <h3>Unordered List (Starters)</h3>
+        <ul>
+            <li>Grilled Chicken Wings</li>
+            <li>Spicy Pepper Soup</li>
+            <li>Vegetable Spring Rolls</li>
+        </ul>
+
+        <h3>Ordered List (Main Dishes)</h3>
+        <ol>
+            <li>Jollof Rice with Grilled Fish</li>
+            <li>Beef Suya Special</li>
+            <li>Egusi Soup with Pounded Yam</li>
+        </ol>
+
+        <h3>Description List (Drinks)</h3>
+        <dl>
+            <dt>Chapman</dt>
+            <dd>A fruity cocktail with soda and bitters.</dd>
+            <dt>Fresh Juice</dt>
+            <dd>Choice of orange, pineapple, or watermelon.</dd>
+        </dl>
+    </section>
+
+    <section>
+        <h2>Chef’s Note</h2>
+        <p>
+            We use <abbr title="High-Quality Ingredients">HQI</abbr> to ensure great taste.
+            All recipes are <code>handcrafted</code> and prepared with <em>passion</em>.
+            Try our <strong>Chef’s Special</strong> today!
+            Our sauces are rich in vitamin <sub>B12</sub> and <sup>C</sup>.
+        </p>
+    </section>
+
+    <section>
+        <h2>Today's Specials</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Dish</th>
+                    <th>Category</th>
+                    <th>Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td rowspan="2">Jollof Rice</td>
+                    <td>Main Dish</td>
+                    <td>₦2,500</td>
+                </tr>
+                <tr>
+                    <td>With Chicken</td>
+                    <td>₦3,000</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3"><strong>Enjoy a free drink with every combo meal!</strong></td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <section>
+        <h2>Reservation Form</h2>
+        <form action="#" method="post">
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" placeholder="Enter your name"><br><br>
+
+            <label for="meal">Select Meal:</label><br>
+            <select id="meal" name="meal">
+                <option value="jollof">Jollof Rice</option>
+                <option value="suya">Beef Suya</option>
+                <option value="egusi">Egusi Soup</option>
+            </select><br><br>
+
+            <label>Dining Option:</label><br>
+            <input type="radio" id="dinein" name="dining" value="dinein">
+            <label for="dinein">Dine In</label>
+            <input type="radio" id="takeout" name="dining" value="takeout">
+            <label for="takeout">Take Out</label><br><br>
+
+            <input type="checkbox" id="newsletter" name="newsletter">
+            <label for="newsletter">Subscribe to our newsletter</label><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 DelishBite Restaurant. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
